@@ -101,3 +101,64 @@ h1 em, h3 em { color: #e8dcae; font-style: normal; }
   .site-footer { padding: 36px 24px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+
+
+/* Department content additions */
+.source-note { padding: 12px 14px; border-left: 2px solid var(--gold); background: #faf9f5; color: #77705a; font-size: 11px !important; }
+.subsection { margin-top: 42px; }
+.subsection-heading { margin-bottom: 18px; }
+.subsection-heading .eyebrow { margin-bottom: 6px; color: var(--red); }
+.subsection-heading h3 { margin: 0; font-size: 22px; letter-spacing: -.04em; }
+.subsection-heading > p:last-child { color: var(--muted); font-size: 12px; }
+.feature-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.feature-grid article, .track-grid article { padding: 18px; background: var(--soft); }
+.feature-grid article > b { color: var(--gold); font: 22px Georgia, serif; }
+.feature-grid h4, .track-grid h4 { margin: 7px 0 5px; font-size: 14px; }
+.feature-grid p, .track-grid p { margin: 0; color: var(--muted); font-size: 11px; }
+.faculty-list { display: grid; gap: 10px; }
+.faculty-list article { display: flex; gap: 14px; align-items: center; padding: 16px; border: 1px solid var(--line); }
+.faculty-initial { width: 48px; height: 48px; flex: 0 0 48px; display: grid; place-items: center; background: #f4eeee; color: var(--red); font: 25px Georgia, serif; }
+.faculty-list h4 { margin: 0 0 4px; font-size: 13px; }
+.faculty-list p, .faculty-list small { margin: 0; color: var(--muted); font-size: 11px; }
+.contact-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 28px; padding: 20px; background: #f5f5f7; }
+.contact-strip > div { flex: 1 1 100%; }
+.contact-strip b { font-size: 14px; }
+.contact-strip p { margin: 3px 0 0; color: var(--muted); font-size: 11px; }
+.contact-strip a { color: var(--red); font-size: 12px; font-weight: 800; }
+.roadmap { display: grid; gap: 12px; margin-top: 22px; }
+.roadmap article { padding: 22px; border: 1px solid var(--line); }
+.step-label, .track-grid article > span { color: var(--red); font-size: 9px; font-weight: 800; letter-spacing: .14em; }
+.roadmap h3 { margin: 5px 0; font-size: 22px; }
+.roadmap article > p { margin: 0 0 12px; color: var(--muted); font-size: 11px; }
+.roadmap ul { margin: 0; padding-left: 17px; color: #555967; font-size: 12px; }
+.track-grid { display: grid; gap: 12px; }
+.track-grid article { min-height: 125px; }
+.track-grid h4 { font-size: 16px; }
+.career-band { display: grid; gap: 12px; margin: 34px 0 18px; padding: 24px; background: #f4f1e8; }
+.career-band .eyebrow { margin-bottom: 5px; color: var(--red); }
+.career-band h3 { margin: 0; font-size: 20px; }
+.career-band > p { margin: 0; color: #5d5b53; font-size: 12px; }
+.event-card { align-items: stretch; }
+.event-card > div:last-child { align-self: center; }
+.event-art { min-height: 125px; }
+.destination-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.destination-tags span { padding: 7px 12px; border: 1px solid var(--line); color: #555967; font-size: 11px; }
+.notice-box { margin-top: 30px; padding: 20px; border: 1px solid var(--line); }
+.notice-box b { font-size: 14px; }
+.notice-box p { color: var(--muted); font-size: 12px; }
+.notice-box a { color: var(--red); font-size: 12px; font-weight: 800; }
+@media (min-width: 700px) {
+  .feature-grid { grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .roadmap { grid-template-columns: repeat(3, 1fr); align-items: stretch; }
+  .roadmap article { padding: 22px 18px; }
+  .track-grid { grid-template-columns: repeat(2, 1fr); }
+  .career-band { grid-template-columns: 1fr 1.2fr; align-items: center; padding: 28px; }
+  .contact-strip > div { flex: 1 1 auto; }
+  .event-card { display: block; }
+  .event-art { min-height: 155px; margin-bottom: 14px; }
+}
+@media (max-width: 420px) {
+  .header-tag { display: none; }
+  .feature-grid { grid-template-columns: 1fr; }
+  .faculty-list article { align-items: flex-start; }
+}
