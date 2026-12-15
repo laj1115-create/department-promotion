@@ -23,3 +23,33 @@ section:not(.hero){scroll-margin-top:30px}.intro-band,.research-section,.activit
 .gallery-grid .gallery-poster img{object-fit:contain;background:#eef0f2}
 @media(min-width:760px){.gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.gallery-grid img{height:210px}}
 @media(max-width:420px){.gallery-grid img{height:135px}}
+
+
+/* Faculty-led visual identity */
+.hero-with-professor{min-height:620px;height:auto;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(270px,.72fr);align-items:center;gap:clamp(24px,5vw,76px);padding:66px max(24px,calc((100vw - 1080px)/2));background:linear-gradient(115deg,#10283f 0%,#1b3b58 62%,#284b65 100%)}
+.hero-with-professor .hero-content{width:auto;margin:0;padding:20px 0}
+.hero-professor{position:relative;margin:0;justify-self:end;width:min(100%,365px);background:#fff;padding:10px 10px 0;box-shadow:0 24px 70px rgba(0,0,0,.28);transform:rotate(1deg)}
+.hero-professor img{display:block;width:100%;aspect-ratio:1/1.12;object-fit:cover;object-position:center 25%}
+.hero-professor figcaption{display:grid;padding:15px 14px 17px;color:var(--navy);line-height:1.45}
+.hero-professor figcaption span{font-size:8px;letter-spacing:.17em;color:#9b252b;font-weight:800}
+.hero-professor figcaption strong{font-size:19px;margin-top:5px}
+.hero-professor figcaption small{font-size:11px;color:#687582;margin-top:2px}
+.hero-with-professor .hero-index{right:max(24px,calc((100vw - 1080px)/2));bottom:22px}
+.professor-section{display:grid;grid-template-columns:minmax(240px,.72fr) minmax(0,1.28fr);gap:clamp(30px,7vw,90px);align-items:center;padding:86px max(24px,calc((100vw - 1080px)/2));background:#f4f5f3}
+.professor-photo-wrap{max-width:340px;background:#fff;padding:12px;box-shadow:0 18px 45px rgba(20,43,69,.12)}
+.professor-photo-wrap img{display:block;width:100%;aspect-ratio:1/1.08;object-fit:cover;object-position:center 25%}
+.professor-copy .section-label{display:block;margin:0 0 18px}
+.professor-copy h2{font-size:clamp(27px,3.4vw,39px);line-height:1.35;letter-spacing:-.05em;margin:0}
+.professor-copy h2 em{font-style:normal;color:var(--red)}
+.professor-role{font-size:12px;font-weight:800;color:var(--red);margin:17px 0}
+.professor-copy>p:not(.professor-role){font-size:13px;color:#56616b;max-width:610px}
+.professor-copy ul{padding-left:18px;color:#56616b;font-size:12px;line-height:2}
+.professor-copy>a{display:inline-block;margin-top:10px;padding-bottom:5px;border-bottom:1px solid var(--red);font-size:11px;font-weight:800;color:var(--red)}
+@media(max-width:760px){
+ .hero-with-professor{grid-template-columns:1fr;gap:30px;padding:58px 24px 75px}
+ .hero-with-professor .hero-content{padding:0}
+ .hero-professor{justify-self:start;width:min(76%,320px);margin-left:auto;margin-right:8px}
+ .hero-with-professor .hero-index{bottom:20px}
+ .professor-section{grid-template-columns:1fr;padding:64px 24px;gap:28px}
+ .professor-photo-wrap{width:min(78%,320px);margin:auto}
+}
