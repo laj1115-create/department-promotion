@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#971b1e">
+  <meta name="description" content="우리 학과의 교육과정, 행사, 입학 및 대학생활을 소개합니다.">
+  <title>학과 소개 | 학과 홍보</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="학과 홍보 홈">
+      <span class="brand-mark">D</span>
+      <span class="brand-copy"><strong>DEPARTMENT</strong><small>학과 홍보 페이지</small></span>
+    </a>
+    <span class="header-tag">KYUNG HEE</span>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <p class="eyebrow"><span></span> DISCOVER YOUR FUTURE</p>
+        <h1 id="hero-title">배움으로 연결하고,<br><em>가능성으로 나아가다.</em></h1>
+        <p class="hero-description">우리 학과에서 배우고 경험하며 만들어갈 미래를 만나보세요.</p>
+        <button class="hero-cta" type="button" data-open-tab="intro">학과 알아보기 <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="hero-decoration" aria-hidden="true"><span>01</span><i></i><b>LEARN · EXPERIENCE · GROW</b></div>
+    </section>
+
+    <section class="content-wrap" aria-label="학과 정보">
+      <div class="section-heading">
+        <p class="eyebrow">EXPLORE THE DEPARTMENT</p>
+        <h2>무엇이 궁금하신가요?</h2>
+        <p>아래 메뉴를 선택하면 필요한 정보를 확인할 수 있습니다.</p>
+      </div>
+
+      <nav class="tab-nav" role="tablist" aria-label="학과 정보 메뉴">
+        <button class="tab-button is-active" id="tab-intro" role="tab" aria-selected="true" aria-controls="panel-intro" data-tab="intro"><span>01</span>학과 소개</button>
+        <button class="tab-button" id="tab-curriculum" role="tab" aria-selected="false" aria-controls="panel-curriculum" data-tab="curriculum" tabindex="-1"><span>02</span>교육과정</button>
+        <button class="tab-button" id="tab-events" role="tab" aria-selected="false" aria-controls="panel-events" data-tab="events" tabindex="-1"><span>03</span>학과 행사 소개</button>
+        <button class="tab-button" id="tab-campus" role="tab" aria-selected="false" aria-controls="panel-campus" data-tab="campus" tabindex="-1"><span>04</span>입학 및 대학생활</button>
+      </nav>
+
+      <div class="tab-panel" id="panel-intro" role="tabpanel" aria-labelledby="tab-intro" data-panel="intro">
+        <div class="panel-kicker">01 / ABOUT US</div>
+        <div class="panel-grid">
+          <div><h3>우리 학과를<br><em>소개합니다.</em></h3></div>
+          <div class="panel-copy"><p>학과의 설립 목적과 교육 방향, 전공의 특징을 소개하는 공간입니다.</p><p class="placeholder-note">이 영역에 학과 소개, 인재상, 교육 목표 및 특장점에 관한 공식 내용을 추가해주세요.</p></div>
+        </div>
+        <div class="info-cards">
+          <article class="info-card"><span class="card-number">A</span><h4>교육 목표</h4><p>학과가 추구하는 교육 목표와 핵심 역량을 소개합니다.</p></article>
+          <article class="info-card"><span class="card-number">B</span><h4>전공의 특징</h4><p>전공 분야와 차별화된 학습 경험을 안내합니다.</p></article>
+          <article class="info-card"><span class="card-number">C</span><h4>졸업 후 진로</h4><p>졸업 후 진출 분야와 진로 방향을 소개합니다.</p></article>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-curriculum" role="tabpanel" aria-labelledby="tab-curriculum" data-panel="curriculum" hidden>
+        <div class="panel-kicker">02 / CURRICULUM</div>
+        <div class="panel-grid"><div><h3>배움의 과정이<br><em>미래의 역량이 됩니다.</em></h3></div><div class="panel-copy"><p>학년별 학습 내용과 전공 이수 흐름을 확인할 수 있습니다.</p><p class="placeholder-note">실제 교과목명, 학점, 이수 기준은 학과의 최신 교육과정표에 맞춰 입력해주세요.</p></div></div>
+        <div class="year-list">
+          <details open><summary><span>1학년</span>기초 소양과 전공 탐색</summary><p>기초 교과목 및 전공 이해를 위한 과목을 안내합니다.</p></details>
+          <details><summary><span>2학년</span>전공 기초 다지기</summary><p>전공의 핵심 개념과 기초 이론을 학습하는 과목을 안내합니다.</p></details>
+          <details><summary><span>3학년</span>전공 심화와 실무 역량</summary><p>전공 심화 과목과 프로젝트·실습 관련 내용을 안내합니다.</p></details>
+          <details><summary><span>4학년</span>진로 설계와 전문성 완성</summary><p>졸업 요건, 캡스톤·현장 경험 및 진로 준비 내용을 안내합니다.</p></details>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-events" role="tabpanel" aria-labelledby="tab-events" data-panel="events" hidden>
+        <div class="panel-kicker">03 / DEPARTMENT LIFE</div>
+        <div class="panel-grid"><div><h3>함께해서 더 큰<br><em>학과의 순간들.</em></h3></div><div class="panel-copy"><p>학생들이 함께 참여하고 성장하는 학과의 다양한 행사를 소개합니다.</p><p class="placeholder-note">행사 일정과 사진, 소개 문구를 실제 학과 활동에 맞게 교체해주세요.</p></div></div>
+        <div class="event-grid">
+          <article class="event-card"><div class="event-art event-art-red">WELCOME<br>DAY</div><div><span>01 / COMMUNITY</span><h4>신입생 환영 행사</h4><p>새로운 학우들과 만나 학과 생활을 시작하는 자리</p></div></article>
+          <article class="event-card"><div class="event-art event-art-blue">FIELD<br>TRIP</div><div><span>02 / EXPERIENCE</span><h4>전공 체험 및 답사</h4><p>교실 밖에서 전공을 경험하고 시야를 넓히는 활동</p></div></article>
+          <article class="event-card"><div class="event-art event-art-gold">FESTIVAL</div><div><span>03 / TOGETHER</span><h4>학과 교류 행사</h4><p>구성원이 함께 소통하고 추억을 만드는 시간</p></div></article>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="panel-campus" role="tabpanel" aria-labelledby="tab-campus" data-panel="campus" hidden>
+        <div class="panel-kicker">04 / ADMISSION & CAMPUS</div>
+        <div class="panel-grid"><div><h3>새로운 시작을<br><em>응원합니다.</em></h3></div><div class="panel-copy"><p>입학을 준비하는 학생과 대학생활을 시작한 학우에게 필요한 정보를 안내합니다.</p><p class="placeholder-note">모집 요강과 입학 일정은 반드시 대학의 공식 공지를 확인할 수 있도록 연결해주세요.</p></div></div>
+        <div class="link-list">
+          <a href="https://www.khu.ac.kr" target="_blank" rel="noopener noreferrer"><span><b>01</b> 경희대학교 공식 홈페이지</span><i>↗</i></a>
+          <a href="https://iphak.khu.ac.kr" target="_blank" rel="noopener noreferrer"><span><b>02</b> 경희대학교 입학처</span><i>↗</i></a>
+          <a href="https://portal.khu.ac.kr" target="_blank" rel="noopener noreferrer"><span><b>03</b> 경희대학교 포털</span><i>↗</i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><span class="brand-mark">D</span><strong>DEPARTMENT</strong></div>
+    <p>학과 홍보 페이지 · 본 페이지의 학과별 세부 정보는 공식 자료로 업데이트해주세요.</p>
+    <small>© <span id="year"></span> DEPARTMENT. ALL RIGHTS RESERVED.</small>
+  </footer>
+</body>
+</html>
