@@ -54,3 +54,12 @@ section:not(.hero){scroll-margin-top:30px}.intro-band,.research-section,.activit
 .khcu-story-thumb img{display:block;width:100%;height:300px;object-fit:cover;object-position:center 35%}
 .khcu-story-thumb>span{position:absolute;left:20px;bottom:14px;font-size:9px;letter-spacing:.15em;font-weight:800;color:#9b252b}
 @media(max-width:640px){.khcu-story-inner{grid-template-columns:1fr}.khcu-story-thumb img{height:230px}}
+
+
+/* Centered department contact below the interview */
+.contact-after-interview{padding:54px 24px 72px;background:#f5f6f6}
+.contact-after-interview .join-strip{max-width:760px;margin:0 auto;padding:34px 40px;border:1px solid #e1e5e8;border-top:4px solid #b49a58;background:#fff;color:#202a35;display:flex;justify-content:center;align-items:center;text-align:center}
+.contact-after-interview .join-strip>div>span{display:block;color:#9b252b;font-size:12px;letter-spacing:.18em}
+.contact-after-interview .join-strip h3{font-size:clamp(24px,3vw,30px);margin:10px 0 12px;color:#142b45}
+.contact-after-interview .join-strip p{font-size:17px;line-height:1.8;margin:2px 0;color:#4e5a65}
+@media(max-width:620px){.contact-after-interview{padding:38px 18px 52px}.contact-after-interview .join-strip{padding:28px 18px}.contact-after-interview .join-strip p{font-size:15px}}
