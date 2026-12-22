@@ -94,3 +94,14 @@ section:not(.hero){scroll-margin-top:30px}.intro-band,.research-section,.activit
 .admission-title-row{gap:12px}
 .admission-actions{padding:12px 20px}
 @media(max-width:480px){.admission-department{font-size:clamp(28px,8vw,38px)}.admission-poster-copy{padding:24px 18px}.admission-actions{padding:8px}}
+
+
+/* Emphasized opening headline and closing footer message */
+.hero-with-professor h1{font-size:clamp(76px,12vw,136px);line-height:1.12;letter-spacing:-.065em}
+.site-footer>p{font-size:20px;line-height:1.7}
+.admission-link-icon{width:52px;height:52px;border:2px solid #fff7df;border-radius:17px;color:#8f2025;background:#ffe8a8;box-shadow:0 5px 0 rgba(16,43,103,.22);transform:rotate(-4deg);transition:transform .18s,background .18s}
+.admission-link-icon:hover,.admission-link-icon:focus-visible{background:#fff;color:#102b67;transform:rotate(4deg) translateY(-2px)}
+@media(max-width:760px){
+ .hero-with-professor h1{font-size:clamp(54px,10vw,88px)}
+ .site-footer>p{font-size:17px}
+}
