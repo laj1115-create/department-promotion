@@ -63,3 +63,19 @@ section:not(.hero){scroll-margin-top:30px}.intro-band,.research-section,.activit
 .contact-after-interview .join-strip h3{font-size:clamp(24px,3vw,30px);margin:10px 0 12px;color:#142b45}
 .contact-after-interview .join-strip p{font-size:17px;line-height:1.8;margin:2px 0;color:#4e5a65}
 @media(max-width:620px){.contact-after-interview{padding:38px 18px 52px}.contact-after-interview .join-strip{padding:28px 18px}.contact-after-interview .join-strip p{font-size:15px}}
+
+
+/* Admission announcement */
+.admission-popup{width:min(440px,calc(100% - 32px));max-height:calc(100dvh - 32px);padding:0;border:0;border-radius:16px;background:#fff;color:#202a35;box-shadow:0 20px 70px #0004;overflow:auto}
+.admission-popup::backdrop{background:rgba(10,22,40,.65)}
+.admission-poster{background:linear-gradient(135deg,#971b1e 0%,#971b1e 48%,#102b67 100%);color:#fff;position:relative;overflow:hidden}
+.admission-poster-copy{padding:32px 26px 36px}
+.admission-eyebrow{font-size:10px;letter-spacing:.12em;color:#f1dfad;font-weight:700;margin:0 0 20px}
+.admission-department{font-size:17px;font-weight:700;margin:0 0 4px}
+.admission-poster h2{font-size:clamp(30px,8vw,44px);line-height:1.2;margin:0 0 12px;letter-spacing:-.04em;color:#fff}
+.admission-poster-copy>p:last-child{font-size:14px;margin:0;color:#fff}
+.admission-image:not([hidden]){display:block;width:100%;height:auto;max-height:65vh;object-fit:contain;background:#fff}
+.admission-actions{display:flex;justify-content:space-between;gap:8px;padding:10px 16px;background:#fff}
+.admission-actions button{border:0;background:transparent;color:#26384d;font:inherit;font-size:13px;min-height:44px;padding:6px 8px;cursor:pointer}
+.admission-actions button:focus-visible{outline:2px solid #971b1e;outline-offset:1px}
+@media(max-width:380px){.admission-poster-copy{padding:24px 18px}.admission-actions{padding:8px}}
