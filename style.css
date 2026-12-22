@@ -79,3 +79,9 @@ section:not(.hero){scroll-margin-top:30px}.intro-band,.research-section,.activit
 .admission-actions button{border:0;background:transparent;color:#26384d;font:inherit;font-size:13px;min-height:44px;padding:6px 8px;cursor:pointer}
 .admission-actions button:focus-visible{outline:2px solid #971b1e;outline-offset:1px}
 @media(max-width:380px){.admission-poster-copy{padding:24px 18px}.admission-actions{padding:8px}}
+
+
+.admission-title-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.admission-title-row h2{margin:0 0 12px}
+.admission-link-icon{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;margin-bottom:12px;border:1px solid #ffffff99;border-radius:50%;color:#fff;background:#102b67;text-decoration:none}
+.admission-link-icon:hover,.admission-link-icon:focus-visible{background:#fff;color:#102b67;outline:2px solid #fff;outline-offset:2px}
