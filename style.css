@@ -107,3 +107,8 @@ section:not(.hero){scroll-margin-top:30px}.intro-band,.research-section,.activit
 }
 
 
+
+
+/* Admission deadline notice */
+.admission-deadline{display:inline-block;margin:16px 0 12px;padding:8px 15px;border:1px solid #f5d98e;border-radius:999px;background:#fff1bf;color:#8f2025;font-size:16px;font-weight:800;letter-spacing:.02em;line-height:1.4}
+@media(max-width:480px){.admission-deadline{font-size:14px;padding:7px 12px;margin:12px 0 9px}}
