@@ -85,3 +85,12 @@ section:not(.hero){scroll-margin-top:30px}.intro-band,.research-section,.activit
 .admission-title-row h2{margin:0 0 12px}
 .admission-link-icon{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;margin-bottom:12px;border:1px solid #ffffff99;border-radius:50%;color:#fff;background:#102b67;text-decoration:none}
 .admission-link-icon:hover,.admission-link-icon:focus-visible{background:#fff;color:#102b67;outline:2px solid #fff;outline-offset:2px}
+
+/* Larger recruitment popup, responsive on small screens */
+.admission-popup{width:min(880px,calc(100% - 24px));max-width:calc(100% - 24px);max-height:calc(100dvh - 24px)}
+.admission-poster-copy{padding:clamp(24px,5vw,64px)}
+.admission-department{font-size:clamp(36px,7vw,51px);line-height:1.2;letter-spacing:-.04em;margin:0 0 12px}
+.admission-poster h2{font-size:clamp(26px,5vw,48px)}
+.admission-title-row{gap:12px}
+.admission-actions{padding:12px 20px}
+@media(max-width:480px){.admission-department{font-size:clamp(28px,8vw,38px)}.admission-poster-copy{padding:24px 18px}.admission-actions{padding:8px}}
