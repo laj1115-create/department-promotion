@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142b45">
+  <title>연구 주제 상세 | 중국연구회</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="research-detail-page">
+  <header class="research-detail-header"><a href="index.html#research">← 연구 주제 목록으로 돌아가기</a></header>
+  <main class="research-detail-main">
+    <span class="research-detail-kicker" id="detail-kicker">CHINESE STUDIES RESEARCH</span>
+    <h1 id="detail-title">연구 주제</h1>
+    <p class="research-detail-subtitle" id="detail-subtitle"></p>
+    <section class="research-detail-panel">
+      <h2>연구 주제 소개</h2>
+      <p id="detail-description">중국연구회에서 함께 살펴본 연구 주제입니다.</p>
+    </section>
+    <nav class="research-detail-nav" aria-label="다른 연구 주제">
+      <a id="previous-topic" href="#">← 이전 주제</a>
+      <a id="next-topic" href="#">다음 주제 →</a>
+    </nav>
+  </main>
+  <script>
+    const topics = [
+      ["오리엔테이션", "중국연구회의 활동 방향과 연구 방법을 함께 살펴보는 첫 만남입니다.", ""],
+      ["중국정치의 위기와 대만 민주주의", "천안문 사태(1989)와 홍콩 사태(2019)를 통해 본 민주화의 대외적 요인. 한중관계연구", "천안문 사태와 홍콩 사태를 중심으로 중국 정치의 위기와 대만 민주주의, 민주화에 영향을 미치는 대외적 요인을 살펴봅니다."],
+      ["시진핑 시기 국내정치 변화 영향 — 대외정책 결정에 미치는 영향", "시진핑 시기 중국 국내정치의 변화가 대외정책 결정에 미치는 영향을 살펴봅니다.", ""],
+      ["‘중화 민족주의’ 강요와 ‘대만 정체성’의 형성", "중화 민족주의와 대만 정체성 형성의 관계를 살펴봅니다.", ""],
+      ["중국의 대만 침공과 미국의 서태평양 철수 가능성 분석", "대만해협을 둘러싼 안보 환경과 미국의 서태평양 전략을 검토합니다.", ""],
+      ["중국식 현대화와 공자학원", "중국식 현대화 담론과 공자학원의 역할을 살펴봅니다.", ""],
+      ["‘중화 민족주의’ 강요와 ‘대만 정체성’의 형성", "중화 민족주의와 대만 정체성 형성에 관한 연구 주제입니다.", ""],
+      ["미중패권과 한중관계의 변화와 도전 — 구동존이에서 화이부동으로", "미중 패권 경쟁 속에서 변화하는 한중관계와 외교적 과제를 살펴봅니다.", ""],
+      ["기술패권경쟁기 미국과 중국의 과학기술외교 전략 변화", "기술패권 경쟁 국면에서 미국과 중국의 과학기술외교 전략 변화를 살펴봅니다.", ""],
+      ["대만의 주권국 여부와 미중 패권경쟁 속 대만문제 전망", "대만의 국제적 지위와 미중 패권 경쟁 속 대만문제의 향방을 검토합니다.", ""],
+      ["통합 전구로서의 남중국해와 대만해협", "남중국해와 대만해협을 통합된 안보 공간의 관점에서 살펴봅니다.", ""],
+      ["중국공산당 100년과 ‘공산당 일당 체제’의 강건함", "중국공산당의 장기 집권과 일당 체제의 지속성을 살펴봅니다.", ""]
+    ];
+    const params = new URLSearchParams(location.search);
+    const number = Math.min(12, Math.max(1, Number(params.get("topic")) || 1));
+    const topic = topics[number - 1];
+    document.title = String(number).padStart(2, "0") + " | " + topic[0] + " — 중국연구회";
+    document.getElementById("detail-kicker").textContent = "RESEARCH " + String(number).padStart(2, "0") + " / 12";
+    document.getElementById("detail-title").textContent = topic[0];
+    document.getElementById("detail-subtitle").textContent = topic[1];
+    document.getElementById("detail-description").textContent = topic[2] || "이 주제의 세부 연구 내용과 발표 자료는 정리되는 대로 이 페이지에 추가할 예정입니다.";
+    const previous = document.getElementById("previous-topic");
+    const next = document.getElementById("next-topic");
+    if (number === 1) previous.hidden = true;
+    else previous.href = "research-detail.html?topic=" + String(number - 1).padStart(2, "0");
+    if (number === 12) next.hidden = true;
+    else next.href = "research-detail.html?topic=" + String(number + 1).padStart(2, "0");
+  </script>
+</body>
+</html>
