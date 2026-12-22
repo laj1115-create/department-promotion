@@ -44,18 +44,8 @@ document.querySelector("#year").textContent = new Date().getFullYear();
   const popup = document.getElementById("admission-popup");
   if (!popup) return;
   const expires = Date.parse("2027-01-14T00:00:00+09:00");
-  const key = "khcu-admission-popup-20270113";
-  const koreaDay = () => new Intl.DateTimeFormat("en-CA", {
-    timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit"
-  }).format(new Date());
-  let dismissed = false;
-  try { dismissed = localStorage.getItem(key) === koreaDay(); } catch (_) {}
-  if (Date.now() < expires && !dismissed) popup.showModal();
+  if (Date.now() < expires) popup.showModal();
   document.getElementById("admission-close").addEventListener("click", () => popup.close());
-  document.getElementById("admission-hide-today").addEventListener("click", () => {
-    try { localStorage.setItem(key, koreaDay()); } catch (_) {}
-    popup.close();
-  });
   popup.addEventListener("click", event => {
     if (event.target === popup) {
       const r = popup.getBoundingClientRect();
