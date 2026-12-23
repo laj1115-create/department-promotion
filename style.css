@@ -135,3 +135,9 @@ section:not(.hero){scroll-margin-top:30px}.intro-band,.research-section,.activit
 .research-detail-nav{display:flex;justify-content:space-between;gap:16px;margin-top:28px}
 .research-detail-nav a{font-size:11px;font-weight:800;color:var(--red)}
 @media(max-width:520px){.research-detail-nav{flex-wrap:wrap}.research-detail-nav a{font-size:10px}}
+
+/* Meeting metadata */
+.research-topic-item .topic-date{font-size:13px;font-weight:700;color:var(--navy);margin:0 0 4px}
+.research-topic-item .topic-people{font-size:12px;color:var(--muted);margin:0 0 5px}
+.research-topic-item .topic-title{display:block}
+.research-cohort{margin:0;padding:14px 18px;background:#edf0f2;color:var(--navy);font-size:15px;font-weight:800}
